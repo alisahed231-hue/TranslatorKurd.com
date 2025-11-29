@@ -1,1 +1,0 @@
-# TranslatorKurd.com
